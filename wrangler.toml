@@ -1,0 +1,8 @@
+name = "ke-sync"
+main = "worker.js"
+compatibility_date = "2026-12-29"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ke_sync"
+database_id = "09f15662-f3dd-4c53-a4a3-3a9c7fa7ec2c"
